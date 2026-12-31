@@ -1,0 +1,111 @@
+date,ticker,article_id,headline,final_label,score,url
+2023-01-10,TCS,N001,"TCS announces financial results for quarter ended December 31, 2022",neutral,0,https://nsearchives.nseindia.com/corporate/SEINT_final_09012023171435.pdf
+2023-03-17,TCS,N002,TCS CEO Rajesh Gopinathan resigns; K Krithivasan named CEO designate,mixed,0,https://nsearchives.nseindia.com/corporate/TCS_16032023194937_SEIntimationF.pdf
+2023-04-13,TCS,N003,TCS Reports Resilient Demand with Strong Order Book and 13.7% CC Growth in FY 23,positive,1,https://nsearchives.nseindia.com/corporate/TCS_12042023173338_SEPressReleasesigned.pdf
+2023-05-22,TCS,N004,TCS Announces Generative AI Partnership with Google Cloud and New Offering for Enterprise Customers,positive,1,https://nsearchives.nseindia.com/corporate/TCS_22052023140016_PR_22May23_3_final.pdf
+2023-07-13,TCS,N005,Robust Order Book and Transformational Deals Mark TCS' Q1,positive,1,https://nsearchives.nseindia.com/corporate/TCS_12072023160141_SEPressRelease.pdf
+2023-10-04,TCS,N006,Asda Signs Multi-Year Partnership with TCS in Divestiture and Digital Transformation Deal,positive,1,https://nsearchives.nseindia.com/corporate/TCS_04102023105513_PR_4Oct23_signed.pdf
+2023-10-12,TCS,N007,TCS board meets on proposal to buy back equity shares,positive,1,https://nsearchives.nseindia.com/corporate/TCS_11102023171321_SEIntimationBBsigned.pdf
+2023-10-12,TCS,N008,TCS Posts Strong Earnings Growth and Large Order Book in Q2,positive,1,https://nsearchives.nseindia.com/corporate/TCS_11102023172101_PRsigned.pdf
+2023-11-20,TCS,N009,ASX signs agreement with TCS to replace its cash equities clearing and settlement platform,positive,1,https://nsearchives.nseindia.com/corporate/TCS_20112023103526_PR_20Nov23_Signed.pdf
+2024-01-12,TCS,N010,Sustained Cloud Demand and Operational Excellence Marks TCS' Q3,positive,1,https://nsearchives.nseindia.com/corporate/TCS_11012024155859_BMoutcomeJan2024pressrelease_signed.pdf
+2024-01-31,TCS,N011,TCS Expands Strategic Partnership with Aviva with a new 15-year agreement in the UK,positive,1,https://nsearchives.nseindia.com/corporate/TCS_30012024160458_PR_30Jan24_signed.pdf
+2024-04-15,TCS,N012,Record Deal Wins and Robust Margins Mark Strong Finish to TCS' FY24,positive,1,https://nsearchives.nseindia.com/corporate/TCS_12042024154356_SELetterPressRelease.pdf
+2024-07-12,TCS,N013,TCS Starts FY2025 on a Strong Note with Broad-Based Growth,positive,1,https://nsearchives.nseindia.com/corporate/TCS_11072024154324_BMoutcomeJuly2024pressrelease_signed.pdf
+2024-10-11,TCS,N014,TCS' Stable Q2 Demonstrates the Resilience of its Diversified Portfolio,positive,1,https://nsearchives.nseindia.com/corporate/TCS_10102024161115_PressReleaseletter.pdf
+2025-01-10,TCS,N015,Strong TCV in a seasonally challenging Q3 positions TCS for Long-Term growth,positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09012025161752_SE_Letter_-_press_releasesigned.pdf
+2025-04-11,TCS,N016,"TCS Crosses $30 Billion Revenue Milestone, Strong Order Book Reinforces Confidence in Long-Term Resilience",positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10042025161039_BM_Outcome_-_April_2025__pressrelease_signed.pdf
+2025-04-11,TCS,N017,Tata Consultancy Services announces the appointment of Ms. Aarthi Subramanian as President and Chief Operating Officer and Mr. Mangesh Sathe as Chief Strategy Officer,neutral,0,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10042025170656_BM_appointment_pressrelease_signed.pdf
+2025-07-11,TCS,N018,Robust Order Book and Operational Resilience mark TCS' Q1,positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10072025160055_BM_Outcome_-_July_2025__pressrelease.pdf
+2025-10-10,TCS,N019,"TCS announces financial results for quarter ended September 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09102025154951_PostBMSELetter.pdf
+2025-10-10,TCS,N020,TCS Acquires US-based ListEngage; Boosts Salesforce Practice and Agentic AI Capabilities,positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09102025162500_SE_Acq.pdf
+2025-11-21,TCS,N021,TCS Secures $1Bn Investment from TPG to Accelerate AI Data Center Business HyperVault,positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_20112025170413_SE_letter_201125_signed.pdf
+2025-12-11,TCS,N022,"TCS Acquires Coastal Cloud, a Leading US Salesforce Consulting Firm",positive,1,https://nsearchives.nseindia.com/corporate/TCS_CORPCS_10122025211605_SE_disclosure_Finalsigned.pdf
+2023-01-13,INFY,N023,"Infosys announces financial results for quarter ended December 31, 2022",neutral,0,https://nsearchives.nseindia.com/corporate/InfyBM12012023_12012023153816.pdf
+2023-03-23,INFY,N024,Kiran Mazumdar-Shaw to retire from Infosys Board; D. Sundaram appointed Lead Independent Director,neutral,0,https://nsearchives.nseindia.com/corporate/INFY_23032023115551_PressReleaseKMSretirementsd.pdf
+2023-04-17,INFY,N025,"Infosys announces financial results for quarter ended March 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/Boardoutcome_April132023_sd_13042023160958.pdf
+2023-07-18,INFY,N026,Infosys discloses a 5-year AI and automation agreement worth about $2 billion,positive,1,https://nsearchives.nseindia.com/corporate/INFY_17072023234439_Infosyscompanystatement.pdf
+2023-07-21,INFY,N027,"Infosys announces financial results for quarter ended June 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/INFY_BM_20072023_20072023155342.pdf
+2023-09-04,INFY,N028,Infosys Completes Acquisition of Danske Bank's IT Centre in India,positive,1,https://nsearchives.nseindia.com/corporate/INFY_01092023195157_PR_01092023.pdf
+2023-10-13,INFY,N029,"Infosys announces financial results for quarter ended September 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/Infy_BM_12102023_12102023155902.pdf
+2023-11-06,INFY,N030,Infosys discloses cyber security incident at US subsidiary Infosys McCamish Systems,negative,-1,https://nsearchives.nseindia.com/corporate/INFY_03112023160001_companystatement31123.pdf
+2023-12-12,INFY,N031,Infosys CFO Nilanjan Roy resigns,negative,-1,https://nsearchives.nseindia.com/corporate/INFY_11122023200054_INFYDISCLOSURE.pdf
+2023-12-26,INFY,N032,Infosys says a global company has terminated a large AI agreement,negative,-1,https://nsearchives.nseindia.com/corporate/INFY_23122023111857_INFY.pdf
+2024-01-12,INFY,N033,"Infosys announces financial results for quarter ended December 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/InfyBMOutcome_11012024160900.pdf
+2024-04-19,INFY,N034,"Infosys announces financial results for quarter ended March 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/INFY_18042024164715_outcome.pdf
+2024-04-19,INFY,N035,Infosys announces acquisition of German engineering R&D firm in-tech,positive,1,https://nsearchives.nseindia.com/corporate/INFY_18042024165501_outcome.pdf
+2024-05-13,INFY,N036,"Infosys Completes Acquisition of Leading Semiconductor Design Services Provider, InSemi",positive,1,https://nsearchives.nseindia.com/corporate/INFY_10052024221839_PR_10052024_2.pdf
+2024-07-19,INFY,N037,"Infosys announces financial results for quarter ended June 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/BMFINALQ1_18072024153846.pdf
+2024-08-01,INFY,N038,Infosys issues statement on GST pre-show cause notice,negative,-1,https://nsearchives.nseindia.com/corporate/INFY_31072024204721_CompanyStatement.pdf
+2024-10-18,INFY,N039,"Infosys announces financial results for quarter ended September 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/BMOutcomeOctober172024_17102024153901.pdf
+2025-01-17,INFY,N040,"Infosys announces financial results for quarter ended December 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/BM_Outcome_January162025_16012025155531.pdf
+2025-04-21,INFY,N041,"Infosys announces financial results for quarter ended March 31, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Infosys_17042025162119_BM_Outcome_April172025.pdf
+2025-07-24,INFY,N042,"Infosys announces financial results for quarter ended June 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Infosys_23072025153626_Outcome23072025.pdf
+2025-09-12,INFY,N043,Infosys board approves share buyback,positive,1,https://nsearchives.nseindia.com/corporate/INFY_11092025215149_Outcome11092025.pdf
+2025-10-17,INFY,N044,"Infosys announces financial results for quarter ended September 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Infosys_16102025160458_BM_Outcome_Oct162025.pdf
+2023-01-09,HCLTECH,N045,HCLTech and The ODP Corporation Announce Agreement for IT and Digital Transformation Services,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_06012023194321_Release06Jan2023.pdf
+2023-01-13,HCLTECH,N046,"HCLTech announces financial results for quarter ended December 31, 2022",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_12012023173928_FinancialResults.pdf
+2023-04-21,HCLTECH,N047,"HCLTech announces financial results for quarter ended March 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_20042023170544_InvestorRelease.pdf
+2023-07-13,HCLTECH,N048,"HCLTech announces financial results for quarter ended June 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_12072023181822_InvestorRelease.pdf
+2023-08-11,HCLTECH,N049,Verizon Business forms global strategic partnership with HCLTech for managed network services,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_10082023211556_NewsRelease10Aug2023.pdf
+2023-09-07,HCLTECH,N050,Siemens selects HCLTech to accelerate cloud-led digital transformation,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_07092023120047_PR_07092023.pdf
+2023-10-13,HCLTECH,N051,"HCLTech announces financial results for quarter ended September 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_12102023175610_InvestorRelease.pdf
+2023-10-30,HCLTECH,N052,HCLTech to accelerate Banco do Brasil's digital transformation with Salesforce,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_30102023150009_PR_30102023.pdf
+2024-01-15,HCLTECH,N053,"HCLTech announces financial results for quarter ended December 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_12012024175111_InvestorRelease12Jan2024.pdf
+2024-04-29,HCLTECH,N054,"HCLTech announces financial results for quarter ended March 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_26042024174139_InvestorRelease.pdf
+2024-05-27,HCLTECH,N055,HCLTech and Arm collaborate on custom silicon chips optimized for AI workloads,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_27052024134819_Release27May2024.pdf
+2024-07-15,HCLTECH,N056,"HCLTech announces financial results for quarter ended June 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_12072024175041_InvestorRelease.pdf
+2024-08-27,HCLTECH,N057,Xerox and HCLTech Extend Agreement to Drive Innovation with AI and Digital Engineering,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_26082024184951_Release26August2024.pdf
+2024-10-15,HCLTECH,N058,"HCLTech announces financial results for quarter ended September 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_14102024173004_InvestorRelease.pdf
+2025-01-14,HCLTECH,N059,"HCLTech announces financial results for quarter ended December 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_13012025174956_Investor_Release.pdf
+2025-04-23,HCLTECH,N060,"HCLTech announces financial results for quarter ended March 31, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_22042025175316_InvestorRelease_1.pdf
+2025-07-15,HCLTECH,N061,"HCLTech announces financial results for quarter ended June 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_14072025175008_InvestorRelease.pdf
+2025-09-08,HCLTECH,N062,HCLTech appoints Amitabh Kant as Independent Director,neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_08092025144014_AppoitnmentofDirector.pdf
+2025-10-14,HCLTECH,N063,"HCLTech announces financial results for quarter ended September 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/HCLTECH_13102025174757_InvestorRelease_3.pdf
+2025-12-19,HCLTECH,N064,HCLTech to Acquire Telco Solutions Business from Hewlett Packard Enterprise (HPE),positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_18122025204408_StockintimationletterofAcquistion.pdf
+2025-12-23,HCLTECH,N065,HCLSoftware to Acquire AI Data Analyst Agents Startup Wobby,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_22122025193057_Stockintimationletter2.pdf
+2025-12-23,HCLTECH,N066,HCLSoftware to Acquire Jaspersoft from Cloud Software Group,positive,1,https://nsearchives.nseindia.com/corporate/HCLTECH_22122025232738_StockIntimationLetter.pdf
+2023-01-16,WIPRO,N067,"Wipro announces financial results for quarter ended December 31, 2022",neutral,0,https://nsearchives.nseindia.com/corporate/Outcome_Q3_13012023153914.pdf
+2023-02-28,WIPRO,N068,Wipro Announces a New Global Business Line Model to Deepen Alignment with Client Priorities,neutral,0,https://nsearchives.nseindia.com/corporate/WIPRO_27022023200751_PR_27022023.pdf
+2023-04-28,WIPRO,N069,"Wipro announces financial results for quarter ended March 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/BMOutcomeQ4_27042023155805.pdf
+2023-07-12,WIPRO,N070,"Wipro Launches Wipro ai360, Commits to Investing $1 Billion in AI Over the Next Three Years",mixed,0,https://nsearchives.nseindia.com/corporate/WIPRO_12072023080152_PR1_12072023.pdf
+2023-07-14,WIPRO,N071,"Wipro announces financial results for quarter ended June 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/OutcomeofBM_13072023153905.pdf
+2023-09-22,WIPRO,N072,Wipro Appoints Aparna C Iyer as Chief Financial Officer,neutral,0,https://nsearchives.nseindia.com/corporate/WIPRO_21092023164746_PR_21092023.pdf
+2023-10-19,WIPRO,N073,"Wipro announces financial results for quarter ended September 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/BMQ2FY24Results_18102023154716.pdf
+2024-01-15,WIPRO,N074,"Wipro announces financial results for quarter ended December 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/Reg33_12012024153637.pdf
+2024-04-08,WIPRO,N075,Wipro Appoints Srinivas Pallia as CEO & Managing Director,neutral,0,https://nsearchives.nseindia.com/corporate/WIPRO_06042024192736_PR_.pdf
+2024-04-22,WIPRO,N076,"Wipro announces financial results for quarter ended March 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/Results_19042024154444.pdf
+2024-05-02,WIPRO,N077,Wipro Wins Multi-Million-Dollar Deal to Transform Nokia's Digital Workplace Services,positive,1,https://nsearchives.nseindia.com/corporate/WIPRO_30042024164356_PR_.pdf
+2024-07-22,WIPRO,N078,"Wipro announces financial results for quarter ended June 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/OutcomeofBoardMeeting_19072024153436.pdf
+2024-10-18,WIPRO,N079,"Wipro announces financial results for quarter ended September 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/FinancialResults_17102024154500.pdf
+2025-01-20,WIPRO,N080,"Wipro announces financial results for quarter ended December 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_17012025154916_PressRelease.pdf
+2025-01-31,WIPRO,N081,Wipro Wins Multi-Million-Dollar Deal by Etihad Airways for IT Transformation and Cost Optimization,positive,1,https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_30012025153431_PressRelease30012025.pdf
+2025-03-27,WIPRO,N082,Wipro Wins A #500m Strategic Deal with UK Insurance Giant Phoenix Group,positive,1,https://nsearchives.nseindia.com/corporate/Cslogin_26032025170450_PressRelease26032025.pdf
+2025-04-17,WIPRO,N083,"Wipro announces financial results for quarter ended March 31, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Cslogin_16042025154033_SEIntimationOutcome.pdf
+2025-07-18,WIPRO,N084,"Wipro announces financial results for quarter ended June 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Cslogin_17072025154651_SEIntimationPressRelease.pdf
+2025-07-25,WIPRO,N085,Wipro Wins Multi-Year Smart Grid Deal from Saudi Electric Company,positive,1,https://nsearchives.nseindia.com/corporate/Cslogin_24072025170022_PressRelease24072025.pdf
+2025-08-22,WIPRO,N086,"Wipro Acquires HARMAN's Digital Transformation Solutions (DTS) Business Unit, Deepening Engineering Innovation and R&D Excellence",positive,1,https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_21082025164215_PressRelease.pdf
+2025-10-17,WIPRO,N087,"Wipro announces financial results for quarter ended September 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_16102025154501_PressRelease.pdf
+2025-12-02,WIPRO,N088,Wipro Completes Acquisition of HARMAN's Digital Transformation Solutions (DTS) Business Unit,positive,1,https://nsearchives.nseindia.com/corporate/Cslogin_02122025090230_PressRelease02122025.pdf
+2023-01-31,TECHM,N089,"Tech Mahindra announces financial results for quarter ended December 31, 2022",neutral,0,https://nsearchives.nseindia.com/corporate/TMLOutcomeofBM30012023_30012023154535.pdf
+2023-03-13,TECHM,N090,Tech Mahindra appoints Mohit Joshi as MD and CEO designate,positive,1,https://nsearchives.nseindia.com/corporate/TECHM_11032023131941_SE_Intimation_F.pdf
+2023-04-28,TECHM,N091,"Tech Mahindra announces financial results for quarter ended March 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/SEINTIMATION2704_27042023155529.pdf
+2023-07-27,TECHM,N092,"Tech Mahindra announces financial results for quarter ended June 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/stockexchangeintimationBM26072023_26072023154919.pdf
+2023-10-26,TECHM,N093,"Tech Mahindra announces financial results for quarter ended September 30, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/SEintimationoutcomeofboardmeeting2510_25102023153511.pdf
+2023-12-04,TECHM,N094,Tech Mahindra discloses penalty order on subsidiary Comviva,negative,-1,https://nsearchives.nseindia.com/corporate/TECHM_02122023111045_Reg30disclosurepenaltycomvivaF.pdf
+2024-01-25,TECHM,N095,"Tech Mahindra announces financial results for quarter ended December 31, 2023",neutral,0,https://nsearchives.nseindia.com/corporate/TMLintimationofoutcomeofboardmeeting24012024F_24012024154930.pdf
+2024-03-06,TECHM,N096,Tech Mahindra discloses a penalty order (March 2024),negative,-1,https://nsearchives.nseindia.com/corporate/TECHM_06032024115639_Reg30_Penalty_060324F.pdf
+2024-04-26,TECHM,N097,"Tech Mahindra announces financial results for quarter ended March 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/OUTCOMEOFTHEBOARDMEETING_FINAL25042024_25042024154503.pdf
+2024-05-07,TECHM,N098,Tech Mahindra discloses a penalty order in Odisha,negative,-1,https://nsearchives.nseindia.com/corporate/TECHM_06052024223501_Reg30disclosurpenaltyTemplateOdisha.pdf
+2024-07-24,TECHM,N099,Tech Mahindra discloses a penalty order in Rajasthan,negative,-1,https://nsearchives.nseindia.com/corporate/TECHM_23072024181235_Reg30disclosurpenaltyRajasthanFY20192020.pdf
+2024-07-26,TECHM,N100,"Tech Mahindra announces financial results for quarter ended June 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/FINALOUTCOMEQ1FY25FFinal_25072024160458.pdf
+2024-08-20,TECHM,N101,Tech Mahindra informs exchanges about sale of land,neutral,0,https://nsearchives.nseindia.com/corporate/TECHM_20082024140002_TMLReg30IntimationtemplatesaleoflandFSigned.pdf
+2024-10-21,TECHM,N102,"Tech Mahindra announces financial results for quarter ended September 30, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/FINALRESULTSF_19102024043730.pdf
+2025-01-01,TECHM,N103,Tech Mahindra discloses a penalty order related to TMGFL,negative,-1,https://nsearchives.nseindia.com/corporate/TECHM_31122024213349_Reg_30_disclosur-penalty_Template_-_TMGFL_DL_17-18_S.pdf
+2025-01-20,TECHM,N104,"Tech Mahindra announces financial results for quarter ended December 31, 2024",neutral,0,https://nsearchives.nseindia.com/corporate/SEintimationOutcomeofBM170125_signed_17012025154155.pdf
+2025-02-05,TECHM,N105,Tech Mahindra gives update on litigation,neutral,0,https://nsearchives.nseindia.com/corporate/TECHM_04022025224028_IntimationforUpdateonLitigationF.pdf
+2025-04-25,TECHM,N106,"Tech Mahindra announces financial results for quarter ended March 31, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/TECHM_24042025172656_SEintimationOutcomeofBMQ4FY25.pdf
+2025-05-05,TECHM,N107,Tech Mahindra files acquisition disclosure related to Mahindra Racing UK,neutral,0,https://nsearchives.nseindia.com/corporate/Ruchie_khanna_02052025212550_SE_Intimation_-_Mahindra_Racing_UK_2nd_May_2025_F_Signed.pdf
+2025-05-14,TECHM,N108,Tech Mahindra Announces Senior Leadership Elevations to Drive Strategic Market Growth,neutral,0,https://nsearchives.nseindia.com/corporate/Apekshakhemka_13052025160159_SEIntimationforSMPchange.pdf
+2025-07-17,TECHM,N109,"Tech Mahindra announces financial results for quarter ended June 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/TECHM_16072025162628_IntimationofOutcomeQ1FY26_Signed.pdf
+2025-10-15,TECHM,N110,"Tech Mahindra announces financial results for quarter ended September 30, 2025",neutral,0,https://nsearchives.nseindia.com/corporate/TECHM_14102025181826_SEOutcomeQ2FY26S.pdf
